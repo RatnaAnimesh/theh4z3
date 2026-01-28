@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H4Z3 - Collection</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="collectionpage">
+
+    <!-- This overlay is used for the page transitions -->
+    <div id="page-transition-overlay"></div>
+    <div class="custom-cursor"></div>
+
+    <header class="site-header">
+        <a href="index.html" class="logotype-link">H4Z3</a>
+        <button class="hamburger" aria-label="Open navigation menu">
+            <span class="line line-1"></span>
+            <span class="line line-2"></span>
+            <span class="line line-3"></span>
+        </button>
+    </header>
+
+    <nav class="fullscreen-nav">
+        <ul>
+            <li><a href="index.html" class="menu-link">HOME</a></li>
+            <li><a href="collection.html" class="menu-link">COLLECTION</a></li>
+            <li><a href="about.html" class="menu-link">ABOUT</a></li>
+        </ul>
+    </nav>
+
+    <main class="content-wrapper page-collection">
+        <div class="collection-header">
+            <h1>COLLECTION</h1>
+            <div class="filters">
+                <!-- A placeholder for sorting/filtering UI -->
+                <select name="sort-by" aria-label="Sort products">
+                    <option value="newest">Newest</option>
+                    <option value="price-hi-lo">Price: High to Low</option>
+                    <option value="price-lo-hi">Price: Low to High</option>
+                </select>
+            </div>
+        </div>
+        <div class="collection-grid">
+            <!-- Each item is a link to its product detail page -->
+            <a href="product.html" class="product-grid-item">
+                <div class="product-image-container">
+                    <img src="https://placehold.co/800x1000/1a1a1a/ffffff?text=STATIC+HOODIE+FRONT" class="img-front" alt="Static Hoodie Front View">
+                    <img src="https://placehold.co/800x1000/2a2a2a/ffffff?text=STATIC+HOODIE+BACK" class="img-back" alt="Static Hoodie Back View">
+                </div>
+                <h3>Static Hoodie</h3>
+                <p class="price">$120</p>
+            </a>
+            <a href="product.html" class="product-grid-item">
+                <div class="product-image-container">
+                    <img src="https://placehold.co/800x1000/2a2a2a/ffffff?text=VOID+CARGO+FRONT" class="img-front" alt="Void Cargo Front View">
+                    <img src="https://placehold.co/800x1000/3a3a3a/ffffff?text=VOID+CARGO+BACK" class="img-back" alt="Void Cargo Back View">
+                </div>
+                <h3>Void Cargo</h3>
+                <p class="price">$150</p>
+            </a>
+            <a href="product.html" class="product-grid-item">
+                <div class="product-image-container">
+                    <img src="https://placehold.co/800x1000/0f0f0f/ffffff?text=PLUME+TEE+FRONT" class="img-front" alt="Plume Tee Front View">
+                    <img src="https://placehold.co/800x1000/1f1f1f/ffffff?text=PLUME+TEE+BACK" class="img-back" alt="Plume Tee Back View">
+                </div>
+                <h3>Plume Tee</h3>
+                <p class="price">$75</p>
+            </a>
+            <a href="product.html" class="product-grid-item">
+                <div class="product-image-container">
+                    <img src="https://placehold.co/800x1000/222222/ffffff?text=GLITCH+CAP+FRONT" class="img-front" alt="Glitch Cap Front View">
+                    <img src="https://placehold.co/800x1000/323232/ffffff?text=GLITCH+CAP+BACK" class="img-back" alt="Glitch Cap Back View">
+                </div>
+                <h3>Glitch Cap</h3>
+                <p class="price">$45</p>
+            </a>
+            <a href="product.html" class="product-grid-item">
+                <div class="product-image-container">
+                    <img src="https://placehold.co/800x1000/151515/ffffff?text=ORBIT+SOCKS+FRONT" class="img-front" alt="Orbit Socks Front View">
+                    <img src="https://placehold.co/800x1000/252525/ffffff?text=ORBIT+SOCKS+BACK" class="img-back" alt="Orbit Socks Back View">
+                </div>
+                <h3>Orbit Socks</h3>
+                <p class="price">$25</p>
+            </a>
+            <a href="product.html" class="product-grid-item">
+                <div class="product-image-container">
+                    <img src="https://placehold.co/800x1000/1c1c1c/ffffff?text=NEBULA+TOTE+FRONT" class="img-front" alt="Nebula Tote Front View">
+                    <img src="https://placehold.co/800x1000/2c2c2c/ffffff?text=NEBULA+TOTE+BACK" class="img-back" alt="Nebula Tote Back View">
+                </div>
+                <h3>Nebula Tote</h3>
+                <p class="price">$60</p>
+            </a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 H4Z3. All rights reserved.</p>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
