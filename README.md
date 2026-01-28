@@ -12,6 +12,9 @@ Welcome to the H4Z3 streetwear brand website! This is a single-page application 
     - `style.css`: Main styles for the website layout and design.
     - `animations.css`: Styles specifically for animations.
   - `index.html`: The main HTML file for the website.
+  - `about.html`: The about page for the website.
+  - `collection.html`: The collection page for the website.
+  - `product.html`: The product page for the website.
 
 ## Getting Started
 
